@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+client/node_modules/
+client/dist/
+
+# Keys — NEVER COMMIT PRIVATE KEYS
+keys/
+*.pem
+*.secret_key
+
+# Rust build artifacts
+counter/contract-v1/target/
+counter/contract-v2/target/
+counter/contract-v3/target/
+counter/counter-call/target/
+counter/tests/target/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Vite
+client/.vite/

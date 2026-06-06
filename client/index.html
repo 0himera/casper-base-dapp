@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casper Network Counter dApp</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>CASPER COUNTER DAPP</h1>
+      <p class="subtitle">Минималистичное черно-белое приложение для взаимодействия со смарт-контрактом</p>
+      <div class="network-selector">
+        <label for="network-mode">Режим сети:</label>
+        <select id="network-mode" class="input">
+          <option value="sim">Локальный симулятор (рекомендуется)</option>
+          <option value="testnet">Casper Testnet (Реальная сеть)</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+      <!-- Секция 1: Аккаунт и подключение -->
+      <section class="card account-section">
+        <h2>1. Аккаунт Casper (Тестовая сеть)</h2>
+        <div class="account-actions">
+          <button id="btn-generate" class="btn btn-primary">Сгенерировать ключ</button>
+          <button id="btn-import" class="btn btn-secondary">Импортировать PEM</button>
+          <button id="btn-faucet" class="btn btn-secondary" disabled>Кран (Получить токены)</button>
+        </div>
+        <div class="account-info">
+          <div class="info-row">
+            <span class="label">Публичный адрес:</span>
+            <span id="account-address" class="value code">Нет ключа</span>
+          </div>
+          <div class="info-row">
+            <span class="label">Баланс:</span>
+            <span id="account-balance" class="value">0.00 CSPR</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Секция 2: Взаимодействие с контрактом -->
+      <section class="card counter-section">
+        <h2>2. Смарт-контракт Счётчика</h2>
+        <div class="contract-config">
+          <div class="info-row">
+            <span class="label">Сеть:</span>
+            <span class="value code">casper-test (Testnet)</span>
+          </div>
+          <div class="info-row">
+            <span class="label">Хэш контракта:</span>
+            <input type="text" id="contract-hash" class="input code" placeholder="hash-..." value="hash-a3cac24aec9de1bbdb87083587b14d8aeffba5dfed27686512b7bb5dee60445d" />
+          </div>
+        </div>
+
+        <div class="counter-display">
+          <span class="counter-label">ТЕКУЩЕЕ ЗНАЧЕНИЕ</span>
+          <div id="counter-value" class="counter-value">?</div>
+          <div class="counter-actions">
+            <button id="btn-get" class="btn btn-primary">Считать значение</button>
+            <button id="btn-inc" class="btn btn-primary" disabled>Увеличить (+1)</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Секция 3: Терминал логов -->
+      <section class="card logs-section">
+        <h2>3. Логи выполнения (Терминал)</h2>
+        <div id="terminal-logs" class="terminal-logs">
+          <div class="log-line system">[system] Приложение запущено. Сгенерируйте ключ для начала работы.</div>
+        </div>
+        <button id="btn-clear-logs" class="btn btn-secondary btn-small">Очистить логи</button>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

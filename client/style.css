@@ -1,0 +1,272 @@
+/* Монохромный минималистичный дизайн в темных тонах */
+:root {
+  --bg-color: #0c0c0c;
+  --card-bg: #121212;
+  --text-color: #e0e0e0;
+  --text-primary: #ffffff;
+  --text-muted: #888888;
+  --border-color: #262626;
+  --border-hover: #404040;
+  --primary-color: #ffffff;
+  --primary-text: #000000;
+  --secondary-color: #1a1a1a;
+  --secondary-border: #333333;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+header {
+  margin-bottom: 2.5rem;
+  text-align: center;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 1.5rem;
+}
+
+h1 {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.network-selector {
+  margin-top: 0.8rem;
+  font-size: 0.85rem;
+}
+
+.network-selector label {
+  color: var(--text-muted);
+  margin-right: 0.5rem;
+}
+
+.network-selector select {
+  background-color: #121212;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 0.3rem 0.5rem;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.8rem;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.network-selector select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+h2 {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  margin-bottom: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+  font-size: 0.9rem;
+  border-bottom: 1px dashed #222;
+  padding-bottom: 0.5rem;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.label {
+  color: var(--text-muted);
+}
+
+.value {
+  color: var(--text-primary);
+}
+
+.code {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.85rem;
+  background-color: #080808;
+  padding: 0.2rem 0.4rem;
+  border-radius: 2px;
+  border: 1px solid #1c1c1c;
+  word-break: break-all;
+}
+
+.input.code {
+  background-color: #050505;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 0.4rem 0.6rem;
+  width: 60%;
+  border-radius: 3px;
+}
+
+.input.code:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+/* Кнопки */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.85rem;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: var(--primary-text);
+  border: 1px solid var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: transparent;
+  color: var(--primary-color);
+}
+
+.btn-primary:disabled {
+  background-color: #333333;
+  color: #666666;
+  border-color: #333333;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--text-color);
+  border: 1px solid var(--secondary-border);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  border-color: var(--primary-color);
+  color: var(--text-primary);
+}
+
+.btn-secondary:disabled {
+  border-color: #222;
+  color: #444;
+  cursor: not-allowed;
+}
+
+.btn-small {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.75rem;
+}
+
+.account-actions, .counter-actions {
+  display: flex;
+  gap: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+
+/* Раздел Счётчика */
+.counter-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #080808;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  padding: 2rem;
+  margin-top: 1rem;
+}
+
+.counter-label {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.counter-value {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  line-height: 1;
+}
+
+/* Терминал логов */
+.terminal-logs {
+  background-color: #050505;
+  border: 1px solid var(--border-color);
+  border-radius: 3px;
+  height: 180px;
+  overflow-y: auto;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.8rem;
+  padding: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.log-line {
+  margin-bottom: 0.4rem;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.log-line.system {
+  color: var(--text-muted);
+}
+
+.log-line.success {
+  color: #00ff00; /* Зеленый цвет для успешных транзакций на терминале */
+}
+
+.log-line.error {
+  color: #ff3333; /* Красный для ошибок */
+}
+
+.log-line.info {
+  color: #33aaff; /* Голубой для информации */
+}
