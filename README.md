@@ -1,4 +1,4 @@
-# CasperHack — Counter dApp on Casper Network
+# CasperCounter — Counter dApp on Casper Network
 
 A full-stack decentralized application (dApp) demonstrating smart contract deployment and interaction on the [Casper Network](https://casper.network).
 
